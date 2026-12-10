@@ -1,16 +1,15 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Nguyen%20Thai%20Hung&fontSize=42&animation=fadeIn&fontAlignY=38" width="100%" />
+</div>
 
-<!--
-**NguyenThaiHungg/NguyenThaiHungg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Network Systems Engineer & Cloud/Infrastructure Developer</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- 🔭 Đang theo học ngành **Mạng máy tính & Truyền thông dữ liệu** tại **UIT (ĐHQG-HCM)**.
+- 🌱 Tập trung phát triển hạ tầng mạng doanh nghiệp (OSPF, BGP, SD-WAN), hệ thống phân tán và tự động hóa Cloud (AWS, OpenStack, Docker, Terraform).
+- 💬 Trao đổi về **Networking, DevOps, Linux, Network Security & Backend**.
+- 📫 Liên hệ: [nguyenthaaihung111026@gmail.com](mailto:nguyenthaaihung111026@gmail.com)
+
+---
