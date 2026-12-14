@@ -7,9 +7,22 @@
 ---
 
 ### About Me
-- 🔭 Đang theo học ngành **Mạng máy tính & Truyền thông dữ liệu** tại **UIT (ĐHQG-HCM)**.
-- 🌱 Tập trung phát triển hạ tầng mạng doanh nghiệp (OSPF, BGP, SD-WAN), hệ thống phân tán và tự động hóa Cloud (AWS, OpenStack, Docker, Terraform).
-- 💬 Trao đổi về **Networking, DevOps, Linux, Network Security, Backend**.
-- 📫 Liên hệ: [nguyenthaaihung111026@gmail.com](mailto:nguyenthaaihung111026@gmail.com)
+- Đang theo học ngành **Mạng máy tính và Truyền thông dữ liệu** tại **UIT (ĐHQG-HCM)**.
+- Tập trung phát triển hạ tầng mạng doanh nghiệp (OSPF, BGP, SD-WAN), hệ thống phân tán và tự động hóa Cloud (AWS, OpenStack, Docker, Terraform).
+- Liên hệ: [nguyenthaaihung111026@gmail.com](mailto:nguyenthaaihung111026@gmail.com)
+
+---
+
+### Technical Focus
+- **Networking and Security:** SD-WAN, TCP/IP, OSPF, BGP, VRF, IPsec VPN, Raw Sockets, Firewall.
+- **Network Simulation and Monitoring:** PNETLab, Cisco Packet Tracer, Wireshark, Nmap, k6 (Load Testing), AWS CloudWatch.
+- **Cloud, Virtualization and DevOps:** Linux (Ubuntu/WSL2), Docker, Docker Compose, AWS, VMware Workstation, VirtualBox, Git/GitHub.
+- **Programming and Automation:** Python (FastAPI, Netmiko, Asyncio, Jinja2), C++, C# (.NET), SQL Server, Firebase.
+
+---
+
+### Featured Projects
+- **[network-config-manager](https://github.com/NguyenThaiHungg/network-config-manager)** — Hệ thống tự động hóa cấu hình và kiểm tra sai lệch (config drift) thiết bị mạng đa nhà cung cấp với **Python, FastAPI, Netmiko, Jinja2** và lab ảo hóa **PNETLab**.
+- **[aws-cloud-native-autoscaling-lab](https://github.com/ngocthuan-tech/aws-cloud-native-autoscaling-lab)** — Kiến trúc hệ thống phân tán tự động mở rộng trên **AWS**, phụ trách kiểm thử tải (**k6**) và giám sát hệ thống (**CloudWatch**).
 
 ---
